@@ -1,0 +1,13 @@
+{
+  "app_title": "📺 AAGAM TV",
+  "m3u_url": "http://duckdns.org",
+  "guide_width": 0.38,
+  "guide_hide_ms": 8000,
+  "banner_hide_ms": 3800,
+  "color_guide_bg": "#BE050E1D",
+  "color_banner_bg": "#E6061224",
+  "color_accent": "#FF00A8E8",
+  "color_gold": "#FFFFD700",
+  "color_subtext": "#FF7FDBFF",
+  "text_list_size": 16
+}
