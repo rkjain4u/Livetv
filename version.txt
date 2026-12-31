@@ -1,1 +1,1 @@
-3,formal,https://github.com/rkjain4u/Livetv/releases/download/v1.2/apk.apk New:\n• Live Remote Theme Config joda gaya hai\n• UI aur Zapping speed behtar ki gayi hai
+1,formal,https://github.com/rkjain4u/Livetv/releases/download/v1.2/apk.apk New:\n• Live Remote Theme Config joda gaya hai\n• UI aur Zapping speed behtar ki gayi hai
